@@ -1,4 +1,4 @@
 # HiLink Plugin Python Requirements (runtime)
 # Installed on the firewall via the py313-httpx package dependency.
 
-httpx>=0.28.0,<1.0.0
+httpx>=0.29.0,<1.0.0
